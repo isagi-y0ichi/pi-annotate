@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "isagi.annotations",
+	"version": "0.5.0",
+	"title": "Annotations",
+	"description": "Lasso or box anything in Pi Roam, write on it by hand, step through the marks and hand them to the agent",
+	"icon": "draw",
+	"requires": ["pi.chrome", "pi.mentions", "pi.sessions", "pi.transcript"]
+}
