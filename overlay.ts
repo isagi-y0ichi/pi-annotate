@@ -86,7 +86,8 @@ const FIND_MS = 6000;
 const EARLIER = "[data-transcript-edge='more'], [data-transcript-load-earlier]";
 
 const still = matchMedia("(prefers-reduced-motion: reduce)");
-const address = () => location.pathname + location.search;
+/** The page's address as Pi writes it in links: its app on an Android home screen puts `/pwa` in front. */
+const address = () => location.pathname.replace(/^\/pwa(?=\/|$)/, "") + location.search;
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string | undefined) {
 	const made = document.createElement(tag);
